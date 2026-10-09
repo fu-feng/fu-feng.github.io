@@ -335,7 +335,7 @@ Silver Medal (105/2176)
 
 <h4 style="margin:0 10px 0;">Conference Reviewers</h4>
 <ul style="margin:0 0 5px;">
-  <li><autocolor> NeurIPS(25), ICML(26 [Silver Reviewer Award]), ICLR(26, 27), AAAI(26,27), CVPR(25,26), ECCV(26), WACV(26), BMVC(26) </autocolor></li>
+  <li><autocolor> NeurIPS[25, 26(Top Reviewer)], ICML[26(Silver Reviewer Award)], ICLR[26, 27], AAAI[26,27], CVPR[25,26], ECCV[26], WACV[26], BMVC[26] </autocolor></li>
 </ul>
 
 <h4 style="margin:0 10px 0;">Journal Reviewers</h4>
