@@ -52,7 +52,7 @@ Jing Wang, <strong>Fu Feng</strong>, Jianhui Lv, Xin Geng
 [comment]: <> (Arxiv)
 <div class="paper">
 <p>
-<strong>[1] Bridging Body and Brain: Gene-Driven Morphology--Control Co-Design</a></strong>
+<strong>[1] Bridging Body and Brain: Gene-Driven Morphology--Control Co-Design</strong>
 <br />
 <strong>Fu Feng</strong>, Ruixiao Shi, Yucheng Xie, Jing Wang, Xin Geng
 <br />
