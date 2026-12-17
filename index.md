@@ -52,19 +52,11 @@ Jing Wang, <strong>Fu Feng</strong>, Jianhui Lv, Xin Geng
 [comment]: <> (Arxiv)
 <div class="paper">
 <p>
-<strong>[1] <a href="./38568.pdf" target="_blank">Bridging Body and Brain: Gene-Driven Morphology--Control Co-Design</a></strong>
+<strong>[1] Bridging Body and Brain: Gene-Driven Morphology--Control Co-Design</a></strong>
 <br />
 <strong>Fu Feng</strong>, Ruixiao Shi, Yucheng Xie, Jing Wang, Xin Geng
 <br />
-<em>
-<strong>
-<i style="color:#1e90ff">
-IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'26)
-</i>,
-<span style="font-style: normal; color:#b22222; font-weight:600;">⭐ Oral</span>
-<span style="font-style: normal; color:#888888;">(Top 0.88%)</span>
-</strong>
-</em>.
+<em><strong><i style="color:#1e90ff">International Conference on Learning Representations (ICLR'27)</i></strong>.</em>
 </p>
 </div>
 
@@ -205,15 +197,7 @@ Yucheng Xie, <strong>Fu Feng</strong>, Ruixiao Shi, Jing Wang, Yong Rui, Xin Gen
 <br />
 Jianlu Shen, <strong>Fu Feng</strong>, Haiqiang Li, Yucheng Xie, Jiaqi Lv, Xin Geng
 <br />
-<em>
-<strong>
-<i style="color:#1e90ff">
-IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'26)
-</i>,
-<span style="font-style: normal; color:#b22222; font-weight:600;">🏆 Compute Transparency Champion Award</span>
-</strong>
-</em>.
-</p>
+<em><strong><i style="color:#1e90ff">International Conference on Learning Representations (ICLR'27)</i></strong>.</em>
 </div>
 
 [comment]: <> (Arxiv)
