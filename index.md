@@ -52,7 +52,26 @@ Jing Wang, <strong>Fu Feng</strong>, Jianhui Lv, Xin Geng
 [comment]: <> (Arxiv)
 <div class="paper">
 <p>
-<strong>[1] <a href="./38568.pdf" target="_blank">Breaking Semantic Boundaries: Distribution-Guided Semantic Exploration for Creative Generation</a></strong>
+<strong>[1] <a href="./38568.pdf" target="_blank">Bridging Body and Brain: Gene-Driven Morphology--Control Co-Design</a></strong>
+<br />
+<strong>Fu Feng</strong>, Ruixiao Shi, Yucheng Xie, Jing Wang, Xin Geng
+<br />
+<em>
+<strong>
+<i style="color:#1e90ff">
+IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'26)
+</i>,
+<span style="font-style: normal; color:#b22222; font-weight:600;">⭐ Oral</span>
+<span style="font-style: normal; color:#888888;">(Top 0.88%)</span>
+</strong>
+</em>.
+</p>
+</div>
+
+[comment]: <> (Arxiv)
+<div class="paper">
+<p>
+<strong>[2] <a href="./38568.pdf" target="_blank">Breaking Semantic Boundaries: Distribution-Guided Semantic Exploration for Creative Generation</a></strong>
 <br />
 <strong>Fu Feng</strong>, Yucheng Xie, Ruixiao Shi, Xu Yang, Jing Wang, Xin Geng
 <br />
@@ -70,7 +89,7 @@ IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'26)
 
 [comment]: <> (Arxiv)
 <div class="paper">
-<p><strong>[2] Knowledge Diversion for Efficient Morphology Control and Policy Transfer</strong>
+<p><strong>[3] Knowledge Diversion for Efficient Morphology Control and Policy Transfer</strong>
 <br />
 <strong>Fu Feng</strong>, Ruixiao Shi, Yucheng Xie, Jianlu Shen, Jing Wang, Xin Geng
 <br />
@@ -83,7 +102,7 @@ IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'26)
 
 [comment]: <> (Arxiv)
 <div class="paper">
-<p><strong>[3] WAVE: Weight Template for Adaptive Initialization of Variable-sized Models</strong>
+<p><strong>[4] WAVE: Weight Template for Adaptive Initialization of Variable-sized Models</strong>
 <br />
 <strong>Fu Feng</strong>, Yucheng Xie, Jing Wang, Xin Geng
 <br />
@@ -96,7 +115,7 @@ IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'26)
 
 [comment]: <> (Arxiv)
 <div class="paper">
-<p><strong>[4] Redefining &lt;Creative&gt; in Dictionary: Towards a Enhanced Semantic Understanding of Creative Generation</strong>
+<p><strong>[5] Redefining &lt;Creative&gt; in Dictionary: Towards a Enhanced Semantic Understanding of Creative Generation</strong>
 <br />
 <strong>Fu Feng</strong>, Yucheng Xie, Xu Yang, Jing Wang, Xin Geng
 <br />
@@ -109,7 +128,7 @@ IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'26)
 
 [comment]: <> (Arxiv)
 <div class="paper">
-<p><strong>[5] ECO: Evolving Core Knowledge for Efficient Transfer</strong>
+<p><strong>[6] ECO: Evolving Core Knowledge for Efficient Transfer</strong>
 <br />
 <strong>Fu Feng</strong>, Yucheng Xie, Ruixiao Shi, Jianlu Shen, Jing Wang, Xin Geng
 <br />
@@ -122,7 +141,7 @@ IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'26)
 
 [comment]: <> (Arxiv)
 <div class="paper">
-<p><strong>[6] Self-Supervised Weight Templates for Scalable Vision Model Initialization</strong>
+<p><strong>[7] Self-Supervised Weight Templates for Scalable Vision Model Initialization</strong>
 <br />
 Yucheng Xie, <strong>Fu Feng</strong>, Ruixiao Shi, Jing Wang, Yong Rui, Xin Geng
 <br />
@@ -136,7 +155,7 @@ Yucheng Xie, <strong>Fu Feng</strong>, Ruixiao Shi, Jing Wang, Yong Rui, Xin Gen
 
 [comment]: <> (Arxiv)
 <div class="paper">
-<p><strong>[7] KIND: Knowledge Integration and Diversion for Training Decomposable Models</strong>
+<p><strong>[8] KIND: Knowledge Integration and Diversion for Training Decomposable Models</strong>
 <br />
 Yucheng Xie, <strong>Fu Feng</strong>, Ruixiao Shi, Jing Wang, Yong Rui, Xin Geng
 <br />
@@ -149,7 +168,7 @@ Yucheng Xie, <strong>Fu Feng</strong>, Ruixiao Shi, Jing Wang, Yong Rui, Xin Gen
 
 <div class="paper">
 <p>
-<strong>[8] DivControl: Knowledge Diversion for Controllable Image Generation</strong>
+<strong>[9] DivControl: Knowledge Diversion for Controllable Image Generation</strong>
 <br />
 Yucheng Xie, <strong>Fu Feng</strong>, Ruixiao Shi, Jing Wang, Yong Rui, Xin Geng
 <br />
@@ -167,7 +186,7 @@ AAAI Conference on Artificial Intelligence (AAAI'26)
  
 [comment]: <> (Arxiv)
 <div class="paper">
-<p><strong>[9] FINE: Factorizing Knowledge for Initialization of Variable-sized Diffusion Models</strong>
+<p><strong>[10] FINE: Factorizing Knowledge for Initialization of Variable-sized Diffusion Models</strong>
 <br />
 Yucheng Xie, <strong>Fu Feng</strong>, Ruixiao Shi, Jing Wang, Yong Rui, Xin Geng
 <br />
@@ -179,9 +198,27 @@ Yucheng Xie, <strong>Fu Feng</strong>, Ruixiao Shi, Jing Wang, Yong Rui, Xin Gen
 </div>
 
 
+
 [comment]: <> (Arxiv)
 <div class="paper">
-<p><strong>[10] One-for-All Model Initialization with Frequency-Domain Knowledge</strong>
+<p><strong>[11] Reparameterize Before You Extract: Training-Free Spectral Preconditioning for Knowledge Transfer</strong>
+<br />
+Jianlu Shen, <strong>Fu Feng</strong>, Haiqiang Li, Yucheng Xie, Jiaqi Lv, Xin Geng
+<br />
+<em>
+<strong>
+<i style="color:#1e90ff">
+IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'26)
+</i>,
+<span style="font-style: normal; color:#b22222; font-weight:600;">🏆 Compute Transparency Champion Award</span>
+</strong>
+</em>.
+</p>
+</div>
+
+[comment]: <> (Arxiv)
+<div class="paper">
+<p><strong>[12] One-for-All Model Initialization with Frequency-Domain Knowledge</strong>
 <br />
 Jianlu Shen, <strong>Fu Feng</strong>, Yucheng Xie, Jiaqi Lv, Xin Geng
 <br />
@@ -198,7 +235,7 @@ IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'26)
 
 [comment]: <> (Arxiv)
 <div class="paper">
-<p><strong>[11] A Unified Framework for Knowledge Transfer in Bidirectional Model Scaling</strong>
+<p><strong>[13] A Unified Framework for Knowledge Transfer in Bidirectional Model Scaling</strong>
 <br />
 Jianlu Shen, <strong>Fu Feng</strong>, Jiaze Xu, Yucheng Xie, Jiaqi Lv, Xin Geng
 <br />
@@ -211,7 +248,7 @@ Jianlu Shen, <strong>Fu Feng</strong>, Jiaze Xu, Yucheng Xie, Jiaqi Lv, Xin Geng
 
 [comment]: <> (Arxiv)
 <div class="paper">
-<p><strong>[12] CHARGE: Chinese Healthcare Augmented Retrieval and Generation Framework</strong>
+<p><strong>[14] CHARGE: Chinese Healthcare Augmented Retrieval and Generation Framework</strong>
 <br />
 Ruixiao Shi, <strong>Fu Feng</strong>, Yucheng Xie, Jing Wang
 <br />
@@ -225,7 +262,7 @@ Ruixiao Shi, <strong>Fu Feng</strong>, Yucheng Xie, Jing Wang
 
 [comment]: <> (Arxiv)
 <div class="paper">
-<p><strong>[13] Cluster-Learngene: Inheriting Adaptive Clusters for Vision Transformers</strong>
+<p><strong>[15] Cluster-Learngene: Inheriting Adaptive Clusters for Vision Transformers</strong>
 <br />
 Qiufeng Wang, Xu Yang, <strong>Fu Feng</strong>, Jing Wang, and Xin Geng
 <br />
@@ -335,7 +372,7 @@ Silver Medal (105/2176)
 
 <h4 style="margin:0 10px 0;">Conference Reviewers</h4>
 <ul style="margin:0 0 5px;">
-  <li><autocolor> NeurIPS[25, 26(Top Reviewer)], ICML[26(Silver Reviewer Award)], ICLR[26, 27], AAAI[26,27], CVPR[25,26], ECCV[26], WACV[26], BMVC[26] </autocolor></li>
+  <li><autocolor> NeurIPS[25, 26(Top Reviewer)], ICML[26(Silver Reviewer Award)], ICLR[26, 27], AAAI[26,27], CVPR[25,26, 27], ECCV[26], WACV[26], BMVC[26] </autocolor></li>
 </ul>
 
 <h4 style="margin:0 10px 0;">Journal Reviewers</h4>
