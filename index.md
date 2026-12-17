@@ -198,6 +198,7 @@ Yucheng Xie, <strong>Fu Feng</strong>, Ruixiao Shi, Jing Wang, Yong Rui, Xin Gen
 Jianlu Shen, <strong>Fu Feng</strong>, Haiqiang Li, Yucheng Xie, Jiaqi Lv, Xin Geng
 <br />
 <em><strong><i style="color:#1e90ff">International Conference on Learning Representations (ICLR'27)</i></strong>.</em>
+</p>
 </div>
 
 [comment]: <> (Arxiv)
